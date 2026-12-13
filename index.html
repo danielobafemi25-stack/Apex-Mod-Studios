@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Apex Mod Studios — Motorsport Technology & Track Development</title>
+<meta name="claude:search" content="Multi-page website for Apex Mod Studios, a motorsport technology studio. Pages for track and circuit development, racing software, Race Control, AI race engineering, projects, partnerships and contact. Dark, cinematic racing design. Similar to a motorsport tech agency site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#090a0d;--bg2:#101217;--card:#14171d;--line:#242831;--tx:#eceef2;--mut:#9aa1ae;--ac:#ff4a2b;--ac2:#4cc9f0;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090a0d}}
+:root[data-theme="dark"]{--bg:#090a0d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.02}
+h1{font-size:clamp(2.8rem,8vw,6rem);font-weight:700}h2{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:600}h3{font-size:1.5rem;font-weight:600}
+a{color:inherit;text-decoration:none}p{color:var(--mut)}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+.sec{padding:84px 0}.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.eyebrow{color:var(--ac);font:600 .8rem Inter;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--ac)}
+.lead{font-size:1.15rem;max-width:640px;margin-top:18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(9,10,13,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(9,10,13,.9);z-index:30}
+.nb{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:700 1.6rem 'Barlow Condensed',Impact,sans-serif;letter-spacing:.06em;text-transform:uppercase}.logo b{color:var(--ac)}
+.links{display:flex;gap:26px;align-items:center}.links a{font-size:.9rem;color:var(--mut);transition:.2s;position:relative}
+.links a:hover,.links a.on{color:var(--tx)}.links a.on:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--ac)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);width:44px;height:44px;border-radius:8px;font-size:1.3rem;cursor:pointer}
+.btn{display:inline-block;background:var(--ac);color:#fff;padding:14px 26px;border-radius:4px;font:600 .8rem Inter;letter-spacing:.12em;text-transform:uppercase;border:0;cursor:pointer;transition:.25s;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.btn:hover{background:#ff6a4d;transform:translateX(3px)}.btn.g{background:transparent;border:1px solid #3a3f4b;clip-path:none}.btn.g:hover{border-color:var(--tx)}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+#app{animation:in .5s ease both}#app.out{opacity:0;transform:translateY(10px);transition:.18s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}.rv.v{opacity:1;transform:none}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 75% 40%,#2a1410 0,transparent 55%),linear-gradient(180deg,#0b0c10,#090a0d)}
+.hero svg{position:absolute;right:-4%;top:50%;transform:translateY(-50%);width:min(640px,95vw);opacity:.5}
+.hero .w{position:relative;width:100%}.hero p{max-width:540px;font-size:1.15rem;margin-top:22px}
+.dash{stroke-dasharray:14 12;animation:d 5s linear infinite}@keyframes d{to{stroke-dashoffset:-260}}
+.grid{display:grid;gap:20px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px;transition:.3s;display:block}
+.card:hover{transform:translateY(-4px);border-color:#3a3f4b;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.card .n{color:var(--ac);font:600 .85rem Inter;letter-spacing:.15em;margin-bottom:12px}.card h3{margin-bottom:10px}.card p{font-size:.95rem}
+.pc{position:relative;min-height:340px;border-radius:6px;overflow:hidden;border:1px solid var(--line);display:flex;align-items:flex-end;transition:.4s}
+.pc:hover{transform:translateY(-4px);border-color:var(--ac)}.pc svg{position:absolute;inset:0;width:100%;height:100%}
+.pc div.i{position:relative;padding:26px;background:linear-gradient(0deg,rgba(9,10,13,.96) 40%,transparent);width:100%}
+.tag{display:inline-block;font:600 .68rem Inter;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-bottom:10px;border:1px solid}
+.t-Concept{color:var(--ac2);border-color:var(--ac2)}.t-Demonstration{color:#ffc247;border-color:#ffc247}.t-Completed{color:#4ade80;border-color:#4ade80}
+.ph{padding:110px 0 70px;background:linear-gradient(180deg,#14100f,var(--bg));border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.ph:after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:340px;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,74,43,.12) 22px 26px)}
+.ph .w{position:relative;z-index:1}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.stat{border-left:2px solid var(--ac);padding-left:18px}.stat b{font:700 2.6rem 'Barlow Condensed',Impact,sans-serif;display:block;line-height:1}
+.alt-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:46px 0;border-top:1px solid var(--line)}
+.alt-row:nth-child(even) .vis{order:2}.vis{aspect-ratio:16/10;border-radius:6px;border:1px solid var(--line);background:radial-gradient(circle at 30% 30%,#2a1511,#0e1015);display:grid;place-items:center;font:700 5rem 'Barlow Condensed',Impact,sans-serif;color:rgba(255,74,43,.35)}
+ul.ck{list-style:none;padding:0;margin-top:14px}ul.ck li{padding:6px 0 6px 26px;position:relative;color:var(--mut)}ul.ck li:before{content:"▸";position:absolute;left:0;color:var(--ac)}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:"0" counter(s);font:700 2.4rem 'Barlow Condensed',Impact,sans-serif;color:var(--ac);display:block;margin-bottom:6px}
+.cta{text-align:center;padding:96px 0;background:radial-gradient(ellipse at center,#2a1410,transparent 70%)}.cta .lead{margin-inline:auto}.cta .row{justify-content:center}
+.note{border:1px dashed #3a3f4b;border-radius:6px;padding:18px 22px;margin-bottom:34px;background:rgba(76,201,240,.05);font-size:.95rem}.note b{color:var(--tx)}
+.fl{display:flex;gap:10px;margin-bottom:30px;flex-wrap:wrap}.fl button{background:none;border:1px solid var(--line);color:var(--mut);padding:9px 18px;border-radius:30px;cursor:pointer;font:500 .85rem Inter;transition:.2s}.fl button.on,.fl button:hover{border-color:var(--ac);color:var(--tx)}
+form{display:grid;gap:18px}label{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);display:grid;gap:8px}
+input,select,textarea{background:var(--card);border:1px solid var(--line);color:var(--tx);padding:14px;border-radius:4px;font:inherit;width:100%;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ac);box-shadow:0 0 0 3px rgba(255,74,43,.15)}.err{color:#ff7a7a;font-size:.8rem;text-transform:none;letter-spacing:0;min-height:1em}
+.ok{background:var(--card);border:1px solid #4ade80;border-radius:6px;padding:28px}.ok pre{white-space:pre-wrap;color:var(--mut);font:.85rem/1.6 Inter;background:var(--bg);padding:16px;border-radius:4px;margin:16px 0}
+footer{background:#06070a;border-top:1px solid var(--line);padding:60px 0 30px;margin-top:0}footer .grid{grid-template-columns:2fr 1fr 1fr}
+footer a{display:block;color:var(--mut);padding:4px 0;font-size:.92rem}footer a:hover{color:var(--ac)}footer h4{font:600 .75rem Inter;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+.copy{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--mut)}
+@media(max-width:900px){.g3,.g4,.g2,.split,.alt-row,footer .grid{grid-template-columns:1fr}.alt-row:nth-child(even) .vis{order:0}.burger{display:block}
+.links{position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 20px;border-bottom:1px solid var(--line);display:none}.links.open{display:flex}.links a{padding:14px 0;border-bottom:1px solid var(--line)}.links a.on:after{display:none}.sec{padding:60px 0}.hero svg{opacity:.35}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="w nb"><a href="#home" class="logo">Apex<b>/</b>Mod Studios</a><button class="burger" id="bg" aria-label="Menu">☰</button><div class="links" id="lk"></div></div></nav>
+<main id="app"></main>
+<footer><div class="w"><div class="grid"><div><a href="#home" class="logo" style="padding:0">Apex<b>/</b>Mod Studios</a><p style="margin-top:12px;max-width:340px;font-size:.92rem">Motorsport technology, circuit design and racing software for sim racing platforms and motorsport businesses.</p></div><div><h4>Explore</h4><div id="f1"></div></div><div><h4>Work with us</h4><a href="#partnerships">Partnerships</a><a href="#contact">Start an enquiry</a><a href="#projects">View projects</a><a href="mailto:Danielobafemi25@gmail.com">Danielobafemi25@gmail.com</a></div></div><div class="copy">© 2026 Apex Mod Studios. All rights reserved.</div></div></footer>
+<script>
+/* ===== Content data: add pages / projects / services here ===== */
+const NAV=[['home','Home'],['about','About'],['services','Services'],['racing-technology','Racing Technology'],['projects','Projects'],['partnerships','Partnerships'],['contact','Contact']];
+const SERVICES=[
+['Track design & development','End-to-end circuit creation, from first sketch to a drivable, optimised track.'],
+['2D circuit layouts','Accurate plan views, corner sequencing, elevation notes and racing-line studies.'],
+['3D track modelling','High-quality surfaces, kerbs, barriers and trackside assets built for real-time engines.'],
+['Complete Assetto Corsa tracks','Full AC track builds: modelling, physics surfaces, AI lines, pits, cameras and packaging.'],
+['Real-world circuit concepts','Original circuit concepts with layout rationale, safety-minded run-off and visual direction.'],
+['Racing software & platforms','PC racing platforms, tools and companion apps designed to scale with your community.'],
+['Race Control systems','Flag, penalty, incident and session management tools with integrations.'],
+['AI racing solutions','AI race engineers, driver coaching and data-driven strategy assistance.'],
+['Server & infrastructure','Reliable server setups, deployment pipelines and monitoring for racing communities.']];
+const PROJECTS=[
+{id:'harbour-street-circuit',title:'Harbour Street Circuit',type:'Concept',cat:'Track',hue:12,sum:'An original real-world circuit concept: a fast waterfront street layout.',body:['A concept exploring a high-speed waterfront street circuit with a technical infield section and a long flowing final sector.','Demonstrates our approach to 2D layout planning, corner sequencing and visual direction before any 3D work begins.'],pts:['2D layout study','Corner and sector breakdown','Visual direction board']},
+{id:'race-control-demo',title:'Race Control Dashboard',type:'Demonstration',cat:'Software',hue:200,sum:'A demonstration of live session monitoring, flags and incident review.',body:['An internal demonstration showing how a Race Control interface can present live timing, flag states and incident queues.','Built to show capability. It is not a client deployment.'],pts:['Live timing view','Incident review queue','Steward decision log']},
+{id:'acc-setup-database',title:'ACC Setup Database',type:'Demonstration',cat:'Software',hue:42,sum:'A prototype for storing, filtering and sharing Assetto Corsa Competizione setups.',body:['A prototype demonstrating a searchable setup library by car, track and conditions, with version history.','Shown to illustrate how platforms could add setup sharing to their community.'],pts:['Car / track / weather filters','Version history','Sharing and rating']},
+{id:'ai-race-engineer',title:'AI Race Engineer',type:'Demonstration',cat:'AI',hue:280,sum:'A prototype voice and data assistant for in-race feedback and post-session analysis.',body:['A prototype that turns telemetry into short, useful race-engineer style messages and post-session summaries.','A demonstration of what is possible, not a released product.'],pts:['Telemetry-driven messages','Post-session summary','Platform integration ready']}];
+const TRACK='M80 300 C60 200 140 120 240 140 C320 156 340 220 420 200 C500 180 480 80 580 70 C680 62 720 150 700 230 C684 300 600 330 540 320 C470 310 450 380 360 390 C260 400 220 340 160 360 C110 376 90 340 80 300Z';
+const trackSvg=(h=12,o=1)=>`<svg viewBox="0 0 780 460" aria-hidden="true"><defs><linearGradient id="g${h}" x1="0" x2="1"><stop offset="0" stop-color="hsl(${h},100%,58%)"/><stop offset="1" stop-color="#4cc9f0"/></linearGradient></defs><path d="${TRACK}" fill="none" stroke="#1d2129" stroke-width="30"/><path d="${TRACK}" fill="none" stroke="url(#g${h})" stroke-width="3" opacity="${o}"/><path class="dash" d="${TRACK}" fill="none" stroke="#fff" stroke-width="1.4" opacity=".6"/><circle cx="80" cy="300" r="6" fill="hsl(${h},100%,58%)"/></svg>`;
+const pCard=p=>`<a class="pc rv" href="#project-${p.id}" style="background:radial-gradient(circle at 70% 30%,hsl(${p.hue},60%,16%),#0b0c10)">${trackSvg(p.hue,.8)}<div class="i"><span class="tag t-${p.type}">${p.type}</span><h3>${p.title}</h3><p style="font-size:.92rem">${p.sum}</p></div></a>`;
+const sCard=(s,i)=>`<div class="card rv"><div class="n">0${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`;
+const cta=(t='Let’s build something fast.')=>`<section class="cta"><div class="w rv"><div class="eyebrow" style="justify-content:center">Start a conversation</div><h2>${t}</h2><p class="lead">Tell us about your platform, track idea or technical challenge. Business enquiries and partnership discussions are both welcome.</p><div class="row"><a class="btn" href="#contact">Contact us</a><a class="btn g" href="#partnerships">Partner with us</a></div></div></section>`;
+const head=(e,t,l)=>`<header class="ph"><div class="w"><div class="eyebrow">${e}</div><h1 style="font-size:clamp(2.4rem,6vw,4.6rem)">${t}</h1><p class="lead">${l}</p></div></header>`;
+
+/* ===== Pages ===== */
+const PAGES={
+home:()=>`<section class="hero">${trackSvg(12)}<div class="w"><div class="eyebrow">Motorsport technology studio</div><h1>Engineered<br>for the <span style="color:var(--ac)">apex.</span></h1><p>Apex Mod Studios designs circuits and builds the racing software behind them, from Assetto Corsa tracks to Race Control and AI race engineering.</p><div class="row"><a class="btn" href="#contact">Start a project</a><a class="btn g" href="#projects">View our work</a></div></div></section>
+<section class="sec"><div class="w split"><div class="rv"><div class="eyebrow">Who we are</div><h2>Track craft meets racing technology</h2></div><div class="rv"><p>Apex Mod Studios is a development studio focused on motorsport. We create accurate, race-ready circuits and the platforms, tools and intelligence that racing communities and businesses rely on.</p><div class="row" style="margin-top:20px"><a class="btn g" href="#about">About us</a></div></div></div></section>
+<section class="sec alt"><div class="w"><div class="eyebrow">Featured services</div><h2>What we build</h2><div class="grid g3" style="margin-top:40px">${[0,2,6].map(i=>sCard(SERVICES[i],i)).join('')}</div><div class="row"><a class="btn g" href="#services">All services</a></div></div></section>
+<section class="sec"><div class="w"><div class="eyebrow">Featured projects</div><h2>Selected work</h2><div class="grid g2" style="margin-top:40px">${PROJECTS.slice(0,2).map(pCard).join('')}</div><div class="row"><a class="btn g" href="#projects">Full portfolio</a></div></div></section>
+<section class="sec alt"><div class="w split"><div class="rv"><div class="eyebrow">Partnerships</div><h2>Your platform, expanded</h2><p class="lead">We work alongside racing platforms and companies as a dedicated development partner, on a project or long-term basis.</p><div class="row"><a class="btn" href="#partnerships">How we partner</a></div></div><div class="grid rv"><div class="card"><h3>Paid development</h3><p>Scoped projects with clear deliverables.</p></div><div class="card"><h3>Long-term partnership</h3><p>An embedded technical team that grows with you.</p></div></div></div></section>${cta()}`,
+
+about:()=>`${head('About us','The team behind the lap','Apex Mod Studios is a motorsport-focused development studio combining track-building craft with software engineering.')}
+<section class="sec"><div class="w split"><div class="rv"><h2>Who we are</h2><p style="margin-top:16px">We are developers and track creators who care about how racing feels and how racing platforms run. Our work spans circuits, tools, data and infrastructure.</p></div><div class="grid g2 rv"><div class="stat"><b>2D→3D</b><p>Full track pipeline</p></div><div class="stat"><b>Sim</b><p>Racing platform focus</p></div><div class="stat"><b>AI</b><p>Race engineering tools</p></div><div class="stat"><b>24/7</b><p>Server-minded builds</p></div></div></div></section>
+<section class="sec alt"><div class="w grid g2"><div class="card rv"><div class="n">VISION</div><h3>Raise the standard of racing technology</h3><p>A racing ecosystem where tracks, tools and data feel professional, reliable and accessible to every platform.</p></div><div class="card rv"><div class="n">MISSION</div><h3>Build what racing platforms need next</h3><p>Deliver dependable circuits and software that help platforms grow, with transparent communication throughout.</p></div></div></section>
+<section class="sec"><div class="w"><div class="eyebrow">Capabilities & approach</div><h2>How we develop</h2><div class="grid g4 steps" style="margin-top:40px">${[['Discover','Understand your platform, community and goals.'],['Design','Plan layouts, architecture and visual direction.'],['Build','Iterate in tested, reviewable milestones.'],['Support','Launch, monitor and keep improving.']].map(s=>`<div class="card rv"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('')}</div></div></section>
+<section class="sec alt"><div class="w split"><div class="rv"><div class="eyebrow">Why Apex</div><h2>Why work with us</h2></div><ul class="ck rv"><li>Specialist focus on motorsport, not generic development</li><li>Track art and software engineering under one roof</li><li>Clear scoping and honest communication</li><li>Built to integrate with your existing platform</li><li>Flexible: single projects or ongoing partnership</li></ul></div></section>${cta()}`,
+
+services:()=>`${head('Services','Everything from kerb to cloud','Track development, racing software and infrastructure, delivered by one specialist team.')}
+<section class="sec"><div class="w"><div class="grid g3">${SERVICES.map(sCard).join('')}</div></div></section>
+<section class="sec alt"><div class="w split"><div class="rv"><h2>Not sure what you need?</h2><p class="lead">Describe the outcome you want and we’ll recommend the right combination of services.</p></div><div class="row rv" style="margin:0"><a class="btn" href="#contact">Discuss your project</a><a class="btn g" href="#racing-technology">Racing technology</a></div></div></section>`,
+
+'racing-technology':()=>`${head('Racing technology','Software that powers the grid','We help racing platforms expand and improve their technology, from the first prototype to a live, supported system.')}
+<section class="sec"><div class="w">${[['PC racing platform development','Custom platforms, launchers and companion apps with accounts, leagues, results and community features.',['Platform architecture','Community & league tools','Scalable back end']],['Race Control solutions','Tools for stewards and organisers to manage sessions, flags, penalties and incidents.',['Live session control','Incident workflow','Broadcast-friendly outputs']],['Racing data integration','Connect telemetry, timing and results into one reliable pipeline.',['Telemetry ingestion','Timing & results APIs','Analytics dashboards']],['AI Race Engineer solutions','Telemetry-aware assistants that give drivers clear, timely feedback and post-session insight.',['In-race messages','Driver coaching','Strategy support']],['ACC setup database solutions','Searchable setup libraries for Assetto Corsa Competizione, organised by car, track and conditions.',['Search & filters','Versioning','Community sharing']]].map((r,i)=>`<div class="alt-row rv"><div class="vis">0${i+1}</div><div><h2 style="font-size:2.2rem">${r[0]}</h2><p style="margin-top:12px">${r[1]}</p><ul class="ck">${r[2].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('')}</div></section>
+<section class="sec alt"><div class="w"><div class="eyebrow">Platform growth</div><h2>How we help platforms expand</h2><div class="grid g3" style="margin-top:36px"><div class="card rv"><h3>Add features</h3><p>Ship new capabilities without overloading your internal team.</p></div><div class="card rv"><h3>Integrate</h3><p>Connect your platform with game data, services and third-party tools.</p></div><div class="card rv"><h3>Stabilise</h3><p>Improve performance, reliability and monitoring as you scale.</p></div></div></div></section>${cta('Ready to upgrade your platform?')}`,
+
+projects:()=>`${head('Projects','The portfolio','Concepts, demonstrations and completed work, each clearly labelled.')}
+<section class="sec"><div class="w"><div class="note"><b>Transparency.</b> Projects marked <span class="tag t-Concept" style="margin:0">Concept</span> or <span class="tag t-Demonstration" style="margin:0">Demonstration</span> are our own work and are not client projects. Completed client work will be labelled <span class="tag t-Completed" style="margin:0">Completed</span> when added.</div><div class="fl" id="fl">${['All','Track','Software','AI'].map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join('')}</div><div class="grid g2" id="pg">${PROJECTS.map(pCard).join('')}</div></div></section>${cta('Have a project in mind?')}`,
+
+partnerships:()=>`${head('Partnerships','Build with a motorsport specialist','We work with racing platforms and companies as a development partner, project by project or for the long term.')}
+<section class="sec"><div class="w"><div class="grid g2">${[['Paid development partnerships','Scoped, milestone-based projects for a specific feature, track or system.'],['Long-term development partnerships','An ongoing relationship where we act as your motorsport development team.'],['Platform expansion & integration','New features and integrations that extend your platform’s reach.'],['Ongoing technical support','Maintenance, monitoring and improvements after launch.']].map((c,i)=>sCard(c,i)).join('')}</div></div></section>
+<section class="sec alt"><div class="w"><div class="eyebrow">How it works</div><h2>Working with us</h2><div class="grid g4 steps" style="margin-top:40px">${[['Enquire','Tell us about your platform and goals.'],['Discuss','We explore scope, fit and approach.'],['Agree','Clear deliverables, timeline and terms.'],['Deliver','Regular milestones, then ongoing support.']].map(s=>`<div class="card rv"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('')}</div></div></section>${cta('Open a partnership discussion')}`,
+
+contact:()=>`${head('Contact','Let’s talk','Business enquiries and partnership discussions are welcome. Tell us what you’re working on.')}
+<section class="sec"><div class="w split" style="align-items:start"><div class="rv"><h2>Start the conversation</h2><p style="margin-top:14px">Share a few details and we’ll know how best to help. Useful things to include:</p><ul class="ck"><li>Your platform or company</li><li>What you’d like to build or improve</li><li>Rough timeline</li><li>Whether you’re exploring a single project or a partnership</li></ul><div class="card" style="margin-top:28px"><div class="n">EMAIL</div><h3 style="font-size:1.25rem;text-transform:none;word-break:break-all"><a href="mailto:Danielobafemi25@gmail.com">Danielobafemi25@gmail.com</a></h3><p style="margin-top:8px">Prefer to write directly? Email us any time.</p></div></div><div id="fw" class="rv"><form id="cf" novalidate>
+<label>Name<input name="name"><span class="err"></span></label><label>Email<input name="email" type="email"><span class="err"></span></label><label>Company<input name="company"></label>
+<label>Project type<select name="type"><option>Track design & development</option><option>Racing software & platform</option><option>Race Control</option><option>AI racing solution</option><option>Server & infrastructure</option><option>Partnership discussion</option><option>Other</option></select></label>
+<label>Message<textarea name="message" rows="5"></textarea><span class="err"></span></label><button class="btn" type="submit">Send enquiry</button></form></div></div></section>`
+};
+
+/* ===== Router ===== */
+const app=document.getElementById('app'),lk=document.getElementById('lk');
+lk.innerHTML=NAV.map(n=>`<a href="#${n[0]}" data-p="${n[0]}">${n[1]}</a>`).join('');
+document.getElementById('f1').innerHTML=NAV.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join('');
+document.getElementById('bg').onclick=()=>lk.classList.toggle('open');
+function projectPage(p){return `<header class="ph"><div class="w"><a href="#projects" style="color:var(--mut);font-size:.85rem">← All projects</a><div class="eyebrow" style="margin-top:20px">${p.cat}</div><h1 style="font-size:clamp(2.4rem,6vw,4.6rem)">${p.title}</h1><p class="lead">${p.sum}</p></div></header><section class="sec"><div class="w split" style="align-items:start"><div class="pc" style="min-height:380px;background:radial-gradient(circle at 70% 30%,hsl(${p.hue},60%,16%),#0b0c10)">${trackSvg(p.hue)}</div><div><span class="tag t-${p.type}">${p.type}</span>${p.body.map(b=>`<p style="margin-bottom:14px">${b}</p>`).join('')}<h3 style="margin-top:24px">Highlights</h3><ul class="ck">${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>${p.type!=='Completed'?`<div class="note" style="margin-top:22px">This is a ${p.type.toLowerCase()} by Apex Mod Studios, not client work.</div>`:''}<div class="row"><a class="btn" href="#contact">Discuss something similar</a></div></div></div></section>`}
+function route(){
+ lk.classList.remove('open');
+ const h=(location.hash||'#home').slice(1);let html,act=h;
+ if(h.startsWith('project-')){const p=PROJECTS.find(x=>'project-'+x.id===h);html=p?projectPage(p):PAGES.home();act='projects'}
+ else html=(PAGES[h]||PAGES.home)();
+ const t=PROJECTS.length&&h.startsWith('project-')?'':'';
+ app.classList.add('out');
+ setTimeout(()=>{app.innerHTML=html;app.classList.remove('out');scrollTo(0,0);
+  lk.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.p===act));
+  const names=Object.fromEntries(NAV);document.title=(names[act]||'Home')+' · Apex Mod Studios';
+  reveal();bind();},170);
+}
+function reveal(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.12});app.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+function bind(){
+ const fl=document.getElementById('fl');
+ if(fl)fl.onclick=e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  document.getElementById('pg').innerHTML=PROJECTS.filter(p=>b.dataset.c==='All'||p.cat===b.dataset.c).map(pCard).join('')||'<p>No projects in this category yet.</p>';
+  app.querySelectorAll('.rv').forEach(e=>e.classList.add('v'))};
+ const f=document.getElementById('cf');
+ if(f)f.onsubmit=e=>{e.preventDefault();let ok=true;const d=Object.fromEntries(new FormData(f));
+  const set=(n,m)=>{f.elements[n].parentElement.querySelector('.err').textContent=m;if(m)ok=false};
+  set('name',d.name.trim()?'':'Please enter your name.');
+  set('email',/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)?'':'Please enter a valid email.');
+  set('message',d.message.trim().length>9?'':'Please add a few details (10+ characters).');
+  if(!ok)return;
+  const s=`Name: ${d.name}\nEmail: ${d.email}\nCompany: ${d.company||'—'}\nProject type: ${d.type}\n\n${d.message}`;
+  document.getElementById('fw').innerHTML=`<div class="ok"><h3>Enquiry ready</h3><p style="margin-top:8px">Thanks, ${d.name.split(' ')[0]}. Review your enquiry, then send it by email.</p><pre id="sm"></pre><div class="row" style="margin-top:0"><a class="btn" id="ml" href="#">Send by email</a><button class="btn g" id="cp">Copy summary</button><a class="btn g" href="#home">Back home</a></div><p style="margin-top:14px;font-size:.85rem">Or email us directly at Danielobafemi25@gmail.com</p></div>`;
+  document.getElementById('ml').href='mailto:Danielobafemi25@gmail.com?subject='+encodeURIComponent('Enquiry: '+d.type+(d.company?' — '+d.company:''))+'&body='+encodeURIComponent(s);
+  document.getElementById('sm').textContent=s;
+  document.getElementById('cp').onclick=async b=>{try{await navigator.clipboard.writeText(s);b.target.textContent='Copied ✓'}catch(_){b.target.textContent='Select text to copy'}}};
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
